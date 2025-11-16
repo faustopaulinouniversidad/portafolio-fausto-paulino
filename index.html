@@ -1,0 +1,398 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portafolio Fausto Paulino | Desarrollador Frontend</title>
+    <meta name="description" content="Portafolio de Fausto Paulino, desarrollador frontend con más de 5 años de experiencia en React, HTML5, CSS3 y JavaScript." />
+    <meta name="keywords" content="Fausto Paulino, desarrollador frontend, React, HTML5, CSS3, JavaScript, portafolio web" />
+    <meta name="author" content="Fausto Paulino" />
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <!-- Font Awesome 6.5.1 -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        referrerpolicy="no-referrer"
+    />
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" aria-label="Barra de navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">
+                    <i class="fas fa-code me-2"></i>Fausto Paulino
+                    <span class="d-none d-sm-inline"> | Frontend</span>
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Alternar navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">Sobre Mí</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">Experiencia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contacto</a>
+                        </li>
+                    </ul>
+                    <button
+                        id="themeToggle"
+                        class="btn btn-outline-light ms-lg-3"
+                        type="button"
+                        aria-label="Cambiar a modo oscuro"
+                    >
+                        <i id="themeToggleIcon" class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Homepage / Hero -->
+        <section
+            id="home"
+            class="hero min-vh-100 d-flex align-items-center justify-content-center text-center"
+            aria-label="Sección de inicio"
+        >
+            <div class="container position-relative">
+                <img
+                    src="fotoperfil.png"
+                    alt="Ilustración de desarrollador frontend"
+                    class="rounded-circle mb-4 hero-img"
+                    width="200"
+                    height="200"
+                />
+                <h1 class="display-4 fw-bold hero-title">
+                    Fausto Paulino
+                </h1>
+                <p class="lead mb-3">
+                    Desarrollador Frontend con más de 5 años de experiencia creando interfaces modernas, rápidas y accesibles con React, HTML5, CSS3 y JavaScript. 🚀
+                </p>
+                <p class="mb-4">
+                    Apasionado por el rendimiento, la experiencia de usuario y las buenas prácticas de desarrollo web.
+                </p>
+                <a href="#projects" class="btn btn-light btn-lg shadow-sm">
+                    <i class="fas fa-eye me-2"></i>Ver proyectos
+                </a>
+            </div>
+        </section>
+
+        <!-- Sobre Mí -->
+        <section id="about" class="py-5" aria-label="Sección sobre mí">
+            <div class="container">
+                <div class="row justify-content-center mb-4">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mb-3">
+                            <i class="fas fa-user me-2"></i>Sobre Mí
+                        </h2>
+                        <p class="lead">
+                            Soy Fausto Paulino, desarrollador frontend con más de 5 años de experiencia construyendo aplicaciones web escalables para productos digitales en la industria Tech. Me especializo en React, HTML5, CSS3 y JavaScript moderno, enfocándome en rendimiento, accesibilidad y diseño responsive. Fuera del código, disfruto documentar procesos y capturar momentos con la cámara. 📸
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row text-center g-4">
+                    <div class="col-md-4">
+                        <div class="p-4 h-100">
+                            <i class="fas fa-laptop-code fa-2x text-primary mb-3" aria-hidden="true"></i>
+                            <h5>Interfaces Modernas</h5>
+                            <p class="mb-0">
+                                Desarrollo componentes reutilizables y vistas SPA usando React, combinando UX intuitiva con patrones de arquitectura claros.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 h-100">
+                            <i class="fas fa-users fa-2x text-primary mb-3" aria-hidden="true"></i>
+                            <h5>Trabajo en Equipo</h5>
+                            <p class="mb-0">
+                                Experiencia colaborando con equipos de producto, UX/UI y backend, aplicando metodologías ágiles y revisiones de código efectivas.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 h-100">
+                            <i class="fas fa-bullseye fa-2x text-primary mb-3" aria-hidden="true"></i>
+                            <h5>Enfoque en Resultados</h5>
+                            <p class="mb-0">
+                                Me centro en métricas como tiempo de carga, Core Web Vitals y conversión, alineando la experiencia de usuario con objetivos de negocio.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="projects" class="py-5 bg-light" aria-label="Sección de proyectos destacados">
+            <div class="container">
+                <h2 class="text-center mb-4">
+                    <i class="fas fa-project-diagram me-2"></i>Proyectos Destacados
+                </h2>
+                <div class="row g-4">
+                    <!-- Proyecto 1 -->
+                    <div class="col-md-4">
+                        <article class="card project-card h-100 border border-2" aria-label="Proyecto E-commerce inteligente">
+                            <img
+                                src="https://www.tucanit.com/wp-content/uploads/2021/10/almadraba.jpg"
+                                class="card-img-top"
+                                alt="Interfaz de un E-commerce moderno"
+                            />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">E-commerce Inteligente</h5>
+                                <p class="card-text">
+                                    Plataforma de comercio electrónico construida con React, HTML5 y Bootstrap, optimizada para dispositivos móviles y con integración de pasarelas de pago y analítica de ventas.
+                                </p>
+                                <p class="card-text">
+                                    <small class="text-muted">
+                                        Tecnologías: React, REST API, Bootstrap 5, LocalStorage.
+                                    </small>
+                                </p>
+                                <a href="#contact" class="btn btn-primary mt-auto" aria-label="Ver más sobre el proyecto E-commerce Inteligente">
+                                    Ver Proyecto
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="col-md-4">
+                        <article class="card project-card h-100 border border-2" aria-label="Proyecto Panel de control analítico">
+                            <img
+                                src="https://www.tucanit.com/wp-content/uploads/2021/10/oficina.jpg"
+                                class="card-img-top"
+                                alt="Panel de control de estadísticas y gráficos"
+                            />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Dashboard Analítico</h5>
+                                <p class="card-text">
+                                    Panel de control interactivo para monitoreo de métricas en tiempo real, usando gráficos dinámicos y componentes reutilizables con JavaScript moderno y CSS modular.
+                                </p>
+                                <p class="card-text">
+                                    <small class="text-muted">
+                                        Tecnologías: HTML5, CSS3, JavaScript vanilla, APIs de terceros.
+                                    </small>
+                                </p>
+                                <a href="#contact" class="btn btn-primary mt-auto" aria-label="Ver más sobre el proyecto Dashboard Analítico">
+                                    Ver Proyecto
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="col-md-4">
+                        <article class="card project-card h-100 border border-2" aria-label="Proyecto Aplicación móvil híbrida">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMIjzhc7m8zFXXhW09E_ZnBNVNRCAwdKZHAQ&s"
+                                class="card-img-top"
+                                alt="Mockup de una aplicación móvil"
+                            />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">App Móvil Híbrida</h5>
+                                <p class="card-text">
+                                    Prototipo de aplicación móvil híbrida con interfaz web responsive, enfocada en reservas y notificaciones en tiempo real, integrando PWA y componentes accesibles.
+                                </p>
+                                <p class="card-text">
+                                    <small class="text-muted">
+                                        Tecnologías: HTML5, CSS3, JavaScript, Service Workers.
+                                    </small>
+                                </p>
+                                <a href="#contact" class="btn btn-primary mt-auto" aria-label="Ver más sobre el proyecto App Móvil Híbrida">
+                                    Ver Proyecto
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experiencia -->
+        <section id="experience" class="py-5" aria-label="Sección de experiencia profesional">
+            <div class="container">
+                <h2 class="text-center mb-4">
+                    <i class="fas fa-briefcase me-2"></i>Experiencia
+                </h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="card experience-card h-100 border border-primary" aria-label="Experiencia en TechCorp Solutions">
+                            <div class="card-body text-center">
+                                <i class="fas fa-building fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h5 class="card-title">Senior Frontend Engineer</h5>
+                                <p class="card-text mb-1">
+                                    TechCorp Solutions · 2022 – Actualidad
+                                </p>
+                                <p class="card-text">
+                                    Liderazgo técnico en la migración de un monolito a SPA con React, optimización de Core Web Vitals y definición de estándares de componentes reutilizables para todo el producto.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card experience-card h-100 border border-primary" aria-label="Experiencia en DigitalWave Labs">
+                            <div class="card-body text-center">
+                                <i class="fas fa-building fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h5 class="card-title">Frontend Developer</h5>
+                                <p class="card-text mb-1">
+                                    DigitalWave Labs · 2020 – 2022
+                                </p>
+                                <p class="card-text">
+                                    Desarrollo de interfaces responsive para dashboards de analítica, implementación de diseño atómico y colaboración estrecha con el equipo de UX para pruebas de usabilidad.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card experience-card h-100 border border-primary" aria-label="Experiencia en StartupHub">
+                            <div class="card-body text-center">
+                                <i class="fas fa-building fa-3x text-primary mb-3" aria-hidden="true"></i>
+                                <h5 class="card-title">Frontend Engineer</h5>
+                                <p class="card-text mb-1">
+                                    StartupHub · 2018 – 2020
+                                </p>
+                                <p class="card-text">
+                                    Construcción de MVPs para startups SaaS, integración con APIs REST, optimización para SEO técnico y configuración de pipelines básicos de CI/CD para entregas rápidas.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contact" class="py-5 bg-light" aria-label="Sección de contacto">
+            <div class="container">
+                <h2 class="text-center mb-4">
+                    <i class="fas fa-envelope me-2"></i>Contacto
+                </h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-6">
+                        <form id="contactForm" aria-label="Formulario de contacto">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Tu nombre"
+                                    required
+                                />
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="email"
+                                    name="email"
+                                    placeholder="tuemail@ejemplo.com"
+                                    required
+                                />
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea
+                                    class="form-control"
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Cuéntame sobre tu proyecto o idea"
+                                    required
+                                ></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                Enviar Mensaje
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-6 text-center">
+                        <h5 class="mb-3">Conéctate en Redes</h5>
+                        <div class="social-links">
+                            <a
+                                href="#"
+                                class="me-3"
+                                aria-label="Perfil de LinkedIn de Fausto Paulino"
+                            >
+                                <i class="fab fa-linkedin fa-2x text-primary"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="me-3"
+                                aria-label="Perfil de GitHub de Fausto Paulino"
+                            >
+                                <i class="fab fa-github fa-2x text-dark"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="me-3"
+                                aria-label="Perfil de Twitter de Fausto Paulino"
+                            >
+                                <i class="fab fa-twitter fa-2x text-info"></i>
+                            </a>
+                            <a
+                                href="#"
+                                aria-label="Perfil de Instagram de Fausto Paulino"
+                            >
+                                <i class="fab fa-instagram fa-2x text-danger"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4" aria-label="Pie de página">
+        <div class="container text-center">
+            <p class="mb-0">
+                © 2025 Fausto Paulino. Construido con pasión por la web
+                <i class="fas fa-heart text-danger" aria-hidden="true"></i>.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.3 JS (bundle) -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+    <!-- Script personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
